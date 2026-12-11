@@ -1,0 +1,10 @@
+{
+  "project": "ShelterScout",
+  "title": "Animal Shelter Capacity",
+  "sector": "Animal Welfare",
+  "subject": "shelter wing",
+  "metric": "Occupied kennels",
+  "unit": "kennels",
+  "threshold": 20,
+  "sample": "North Wing"
+}
